@@ -1,0 +1,8 @@
+# Archivo fuente pesado (218 MB > límite de 100 MB de GitHub); el sitio usa assets/carta-la-vieja-europa.pdf y assets/images/
+MENU-LVE-2.0.pdf
+
+# Archivos de sistema y editores
+.DS_Store
+Thumbs.db
+*.log
+.vscode/

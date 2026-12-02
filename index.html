@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Vieja Europa | Restaurante Italiano en Quito desde 1967</title>
+  <meta name="description" content="Descubre la auténtica cocina romana en Quito. Más de 55 años de tradición, pasta artesanal y recetas originales de Luki Spaziani. Reserva tu mesa hoy.">
+  <meta name="keywords" content="restaurante italiano quito, la vieja europa, pasta artesanal quito, comida romana ecuador, luki spaziani, reservas restaurante quito">
+  <meta name="author" content="La Vieja Europa">
+  <meta name="theme-color" content="#2C3E2D">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="restaurant">
+  <meta property="og:locale" content="es_EC">
+  <meta property="og:title" content="La Vieja Europa | Restaurante Italiano en Quito desde 1967">
+  <meta property="og:description" content="Casi seis décadas de auténtica gastronomía italiana y romana en Quito. Pasta artesanal, horno de leña y recetas originales de Luki Spaziani.">
+
+  <!-- Favicon Inline SVG (Emblema 1967) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%232C3E2D' stroke='%23B8965A' stroke-width='3'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='24' fill='%23FAF7F2'%3ELVE%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Playfair Display (600, 700) & Plus Jakarta Sans (400, 500, 600) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Hoja de Estilos -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- =======================================================================
+       3.1 Navbar (Navegación Superior Fija)
+       ======================================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#inicio" class="brand-logo" aria-label="La Vieja Europa - Ir al inicio">
+        <svg class="brand-crest" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="1.6"/>
+          <circle cx="24" cy="24" r="17" stroke="#B8965A" stroke-width="1"/>
+          <path d="M17 17V31H24M27 17L31 31L35 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">La Vieja Europa</span>
+          <span class="brand-sub">Quito • Dal 1967</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link is-active">Inicio</a>
+        <a href="#historia" class="nav-link">Nuestra Historia</a>
+        <a href="#carta" class="nav-link">La Carta</a>
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#ubicacion" class="nav-link">Ubicación</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#reservas" class="btn btn-primary btn-sm nav-cta-desktop" data-scroll-reserve>
+          Reservar Mesa
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Abrir menú de navegación"
+        >
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menú Móvil Desplegable -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav aria-label="Navegación móvil">
+      <ul class="mobile-menu-list">
+        <li><a href="#inicio" class="mobile-menu-link">Inicio</a></li>
+        <li><a href="#historia" class="mobile-menu-link">Nuestra Historia</a></li>
+        <li><a href="#carta" class="mobile-menu-link">La Carta</a></li>
+        <li><a href="#servicios" class="mobile-menu-link">Servicios</a></li>
+        <li><a href="#ubicacion" class="mobile-menu-link">Ubicación</a></li>
+      </ul>
+      <a href="#reservas" class="btn btn-primary mobile-menu-cta" data-scroll-reserve>
+        Reservar Mesa
+      </a>
+    </nav>
+  </div>
+
+  <main id="contenido-principal">
+    <!-- =====================================================================
+         3.2 Sección 1: Hero Section
+         ===================================================================== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-heading">
+      <div class="hero-media">
+        <img
+          src="assets/images/hero-trattoria.jpg"
+          alt="Lasagna artesanal horneada en cazuela de barro con copa de vino blanco y tomates cherry en La Vieja Europa"
+          class="hero-img"
+          width="1440"
+          height="1345"
+          fetchpriority="high"
+        >
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero-content">
+          <p class="hero-eyebrow">QUITO • DESDE 1967</p>
+          <h1 class="hero-title" id="hero-heading">Tradición italiana en Quito desde 1967</h1>
+          <p class="hero-subtitle">
+            Casi seis décadas de recetas auténticas nacidas en Roma y servidas en el corazón de la ciudad.
+          </p>
+          <div class="hero-actions">
+            <a href="#reservas" class="btn btn-primary" data-scroll-reserve>
+              Reservar Mesa
+            </a>
+            <a href="#carta" class="btn btn-outline-gold">
+              Ver la Carta
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>Descubrir</span>
+        <span class="hero-scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3.3 Sección 2: Barra de Legado y Prueba Social
+         ===================================================================== -->
+    <section class="legacy-bar" aria-label="Pilares de nuestra trayectoria">
+      <div class="container">
+        <div class="legacy-grid">
+          <article class="legacy-item reveal">
+            <h2 class="legacy-title">+58 Años de Historia</h2>
+            <p class="legacy-desc">Trayectoria ininterrumpida deleitando a la ciudad de Quito.</p>
+          </article>
+          <article class="legacy-item reveal">
+            <h2 class="legacy-title">Recetas Originales</h2>
+            <p class="legacy-desc">El legado vivo y las técnicas de su fundador Luki Spaziani.</p>
+          </article>
+          <article class="legacy-item reveal">
+            <h2 class="legacy-title">Gastronomía Romana</h2>
+            <p class="legacy-desc">Ingredientes de alta selección y preparación de pasta hecha en casa.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3.4 Sección 3: Nuestra Historia (Storytelling Editorial)
+         ===================================================================== -->
+    <section class="section story-section" id="historia" aria-labelledby="historia-heading">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-frame reveal">
+            <img
+              src="assets/images/historia-luki.jpg"
+              alt="Tiramisú artesanal y carta clásica de cuero grabada de La Vieja Europa by Luki — Cucina Italiana"
+              class="story-img"
+              width="960"
+              height="1018"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="story-content reveal">
+            <span class="section-eyebrow">Herencia Romana</span>
+            <h2 class="section-heading" id="historia-heading">Nuestra Historia</h2>
+            <blockquote class="story-quote">
+              “De las calles eternas de Roma al corazón de Quito, manteniendo intacto el calor de la mesa familiar.”
+            </blockquote>
+            <p class="story-body">
+              En la Roma de 1965, Luki Spaziani, con apenas 23 años, conoció a un sacerdote oriundo de Pifo que le habló sobre las oportunidades de Ecuador. Inspirado por la promesa de un nuevo hogar, en 1967 Luki emprendió un viaje trasatlántico trayendo consigo la sazón, las recetas de su familia y la pasión por la verdadera cocina romana. Hoy, La Vieja Europa mantiene vivo ese legado en cada plato que servimos.
+            </p>
+            <div class="story-signature">
+              <div class="story-sig-monogram" aria-hidden="true">LS</div>
+              <div>
+                <p class="story-sig-name">Luki Spaziani</p>
+                <p class="story-sig-role">Fundador • Quito, Ecuador (1967)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3.5 Sección 4: La Carta Digital Interactiva y Platos Insignia
+         ===================================================================== -->
+    <section class="section menu-section" id="carta" aria-labelledby="carta-heading">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-eyebrow">Elaboración Artesanal</span>
+          <h2 class="section-heading" id="carta-heading">La Carta Digital</h2>
+          <p class="section-lead">
+            Pasta fresca amasada a diario con sémola de grano duro, pizzas de masa delgada al horno de leña y recetas italianas custodiadas desde 1967.
+          </p>
+        </div>
+
+        <div class="menu-tabs" id="menu-tablist" role="tablist" aria-label="Categorías del menú">
+          <button type="button" class="menu-tab is-active" role="tab" aria-selected="true" tabindex="0" data-category="platos-insignia">
+            Platos Insignia
+          </button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" tabindex="-1" data-category="entradas-ensaladas">
+            Entradas y Ensaladas
+          </button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" tabindex="-1" data-category="zuppa">
+            Zuppa
+          </button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" tabindex="-1" data-category="pizzas">
+            Pizzas
+          </button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" tabindex="-1" data-category="pastas-risottos">
+            Pastas y Risottos
+          </button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" tabindex="-1" data-category="sugerencias-chef">
+            Sugerencias del Chef
+          </button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" tabindex="-1" data-category="postres-bebidas">
+            Postres y Bebidas
+          </button>
+        </div>
+
+        <div class="menu-grid" id="menu-grid" role="tabpanel" aria-live="polite">
+          <!-- Renderizado dinámico por js/app.js -->
+        </div>
+
+        <div class="menu-footer-cta reveal">
+          <a
+            href="assets/carta-la-vieja-europa.pdf"
+            download="Carta-La-Vieja-Europa-Quito.pdf"
+            class="btn btn-outline-dark"
+            id="download-menu-pdf"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            Descargar Carta Completa (PDF)
+          </a>
+          <p class="menu-note">Todos los precios incluyen IVA. Por favor informar al mesero si sufre de alguna alergia.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3.6 Sección 5: Nuestros Servicios (3 Pilares)
+         ===================================================================== -->
+    <section class="section services-section" id="servicios" aria-labelledby="servicios-heading">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-eyebrow">Hospitalidad Italiana</span>
+          <h2 class="section-heading" id="servicios-heading">Nuestros Servicios</h2>
+          <p class="section-lead">
+            Desde una cena íntima bajo luz cálida hasta la comodidad de disfrutar nuestras pastas y horneados en casa o en eventos corporativos.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Pilar 1: Experiencia en Salón -->
+          <article class="service-card reveal">
+            <div class="service-icon-wrap" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 22h8"/>
+                <path d="M12 15v7"/>
+                <path d="M7 2h10l-1.2 7.2A4 4 0 0 1 12 12.5a4 4 0 0 1-3.8-3.3L7 2z"/>
+                <path d="M7.5 6h9"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Experiencia en Salón</h3>
+            <p class="service-desc">
+              Un refugio de ambiente clásico y atención cercana para veladas románticas, almuerzos ejecutivos y celebraciones familiares que se convierten en recuerdos.
+            </p>
+            <a href="#reservas" class="service-link" data-scroll-reserve>
+              Reservar tu mesa
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Pilar 2: Domicilio & Para Llevar -->
+          <article class="service-card reveal">
+            <div class="service-icon-wrap" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                <line x1="3" y1="6" x2="21" y2="6"/>
+                <path d="M16 10a4 4 0 0 1-8 0"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Domicilio &amp; Para Llevar</h3>
+            <p class="service-desc">
+              Lleva el sabor de Roma directo a tu mesa. Preparamos tu pedido recién hecho en empaques térmicos para retiro en local o entrega por WhatsApp y plataformas habilitadas.
+            </p>
+            <a href="#reservas" id="whatsapp-delivery-link" target="_blank" rel="noopener noreferrer" class="service-link">
+              Pedir por WhatsApp
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Pilar 3: Delicatessen & Eventos Privados -->
+          <article class="service-card reveal">
+            <div class="service-icon-wrap" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l2.4 4.8L20 7.6l-4 3.9.9 5.5L12 14.4 7.1 17l.9-5.5-4-3.9 5.6-.8L12 2z"/>
+                <path d="M5 21h14"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Delicatessen &amp; Eventos Privados</h3>
+            <p class="service-desc">
+              Atención personalizada para banquetes, almuerzos corporativos y eventos privados, además de nuestra selección delicatessen con pastas frescas y salsas de la casa.
+            </p>
+            <a href="#reservas" id="whatsapp-events-link" target="_blank" rel="noopener noreferrer" class="service-link">
+              Cotizar evento o delicatessen
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3.7 Sección 6: Reservas y Ubicación
+         ===================================================================== -->
+    <section class="section booking-section" id="reservas" aria-labelledby="reservas-heading">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-eyebrow">Tu Mesa Espera</span>
+          <h2 class="section-heading" id="reservas-heading">Reservas y Ubicación</h2>
+          <p class="section-lead">
+            Asegura tu mesa en segundos enviando los detalles de tu visita directamente a nuestro equipo de recepción vía WhatsApp.
+          </p>
+        </div>
+
+        <div class="booking-grid">
+          <!-- Formulario de Reserva WhatsApp -->
+          <div class="booking-card reveal">
+            <h3 class="booking-card-title">Solicitar Reserva</h3>
+            <p class="booking-card-sub">Completa tus datos y confirma al instante por WhatsApp.</p>
+
+            <form class="booking-form" id="booking-form">
+              <div class="form-group">
+                <label class="form-label" for="nombre">Nombre completo <span>*</span></label>
+                <input
+                  type="text"
+                  id="nombre"
+                  name="nombre"
+                  class="form-control"
+                  placeholder="Ej. María Fernanda Andrade"
+                  autocomplete="name"
+                  required
+                >
+              </div>
+
+              <div class="booking-form-row">
+                <div class="form-group">
+                  <label class="form-label" for="fecha">Fecha de reserva <span>*</span></label>
+                  <input
+                    type="date"
+                    id="fecha"
+                    name="fecha"
+                    class="form-control"
+                    required
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="hora">Hora sugerida <span>*</span></label>
+                  <select id="hora" name="hora" class="form-control" required>
+                    <optgroup label="Almuerzo">
+                      <option value="12:30">12:30 PM</option>
+                      <option value="13:00">13:00 PM</option>
+                      <option value="13:30" selected>13:30 PM</option>
+                      <option value="14:00">14:00 PM</option>
+                      <option value="14:30">14:30 PM</option>
+                      <option value="15:00">15:00 PM</option>
+                    </optgroup>
+                    <optgroup label="Cena (Martes a Sábado)">
+                      <option value="18:45">18:45 PM</option>
+                      <option value="19:15">19:15 PM</option>
+                      <option value="19:45">19:45 PM</option>
+                      <option value="20:15">20:15 PM</option>
+                      <option value="20:45">20:45 PM</option>
+                      <option value="21:15">21:15 PM</option>
+                    </optgroup>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="personas">Número de comensales <span>*</span></label>
+                <input
+                  type="number"
+                  id="personas"
+                  name="personas"
+                  class="form-control"
+                  min="1"
+                  max="30"
+                  value="2"
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="notas">Ocasión / Notas especiales (opcional)</label>
+                <textarea
+                  id="notas"
+                  name="notas"
+                  class="form-control"
+                  placeholder="Aniversario, mesa tranquila, alergias alimentarias o silla para niños..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary form-submit">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+                Confirmar Reserva por WhatsApp
+              </button>
+
+              <p class="form-feedback" id="booking-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <!-- Información de Ubicación y Mapa -->
+          <div class="location-panel reveal" id="ubicacion">
+            <div class="info-card">
+              <div class="info-row">
+                <div class="info-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="info-label">Dirección en Quito</p>
+                  <p class="info-value">Av. Isabel la Católica N26-03 y Julio Zaldumbide (esq. Cristóbal Gangotena), La Floresta, Quito, Ecuador</p>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <div class="info-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="info-label">Teléfonos de Contacto</p>
+                  <p class="info-value">
+                    <a href="tel:+59322226153">+593 2 222 6153</a> &bull;
+                    <a href="tel:+593981276493">+593 98 127 6493</a>
+                  </p>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <div class="info-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polyline points="12 6 12 12 16 14"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="info-label">Horarios de Atención</p>
+                  <div class="info-hours-grid">
+                    <p><strong>Lunes:</strong> Almuerzo 12:30 – 15:45</p>
+                    <p><strong>Martes a Sábado:</strong> Almuerzo 12:30 – 15:45 | Cena 18:45 – 22:15</p>
+                    <p><strong>Domingo:</strong> Almuerzo continuo 12:30 – 16:30</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="map-wrapper">
+              <iframe
+                title="Mapa de ubicación de La Vieja Europa en La Floresta, Quito"
+                src="https://maps.google.com/maps?q=La%20Vieja%20Europa%20Isabel%20la%20Catolica%20Quito%20Ecuador&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       Footer Completo
+       ======================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="footer-brand-name">La Vieja Europa</p>
+          <p class="footer-tagline">
+            Referente de la gastronomía italiana y romana en Quito desde 1967. Pasta artesanal, horno de leña y el legado vivo de Luki Spaziani.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Explorar</h3>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#historia">Nuestra Historia</a></li>
+            <li><a href="#carta">La Carta Digital</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#reservas">Reservar Mesa</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Síguenos</h3>
+          <p class="footer-tagline">Comparte tu velada y descubre nuestras sugerencias de temporada.</p>
+          <div class="social-links">
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn"
+              aria-label="Instagram de La Vieja Europa"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a
+              href="https://www.facebook.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn"
+              aria-label="Facebook de La Vieja Europa"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 La Vieja Europa. Todos los derechos reservados.</p>
+        <div class="footer-legal">
+          <button type="button" class="footer-text-btn" id="open-privacy-modal">
+            Aviso de Privacidad
+          </button>
+          <a href="#ubicacion">Quito, Ecuador</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Aviso de Privacidad -->
+  <div class="modal-backdrop" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="privacy-title">Aviso de Privacidad</h3>
+        <button type="button" class="modal-close" id="close-privacy-modal" aria-label="Cerrar aviso de privacidad">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>
+          En <strong>La Vieja Europa</strong> respetamos tu privacidad. Este sitio web no almacena bases de datos personales ni utiliza rastreadores publicitarios de terceros.
+        </p>
+        <p>
+          Los datos ingresados en el formulario de reserva (nombre, fecha, hora, número de comensales y notas) se utilizan exclusivamente para redactar el mensaje que decides enviar directamente a nuestro canal oficial de WhatsApp.
+        </p>
+        <p>
+          Para consultas adicionales, puedes comunicarte directamente al teléfono +593 2 222 6153 o visitarnos en Av. Isabel la Católica N26-03 y Julio Zaldumbide, Quito.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/app.js" defer></script>
+</body>
+</html>
