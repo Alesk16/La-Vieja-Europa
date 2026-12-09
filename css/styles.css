@@ -273,14 +273,14 @@ h3,
 .brand-logo {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   flex-shrink: 0;
 }
 
-.brand-crest {
-  width: 38px;
-  height: 38px;
-  color: var(--color-secondary);
+.brand-logo-img {
+  height: 54px;
+  width: auto;
+  display: block;
   flex-shrink: 0;
 }
 
@@ -739,13 +739,19 @@ h3,
   margin-bottom: 24px;
 }
 
+.story-signatures {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  padding-top: 18px;
+  border-top: 1px solid var(--color-accent-light);
+  width: 100%;
+}
+
 .story-signature {
   display: flex;
   align-items: center;
   gap: 14px;
-  padding-top: 16px;
-  border-top: 1px solid var(--color-accent-light);
-  width: 100%;
 }
 
 .story-sig-monogram {
@@ -761,6 +767,11 @@ h3,
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+}
+
+.story-sig-monogram--owner {
+  background-color: var(--color-secondary);
+  color: #FAF7F2;
 }
 
 .story-sig-name {
@@ -1399,12 +1410,11 @@ textarea.form-control {
   border-bottom: 1px solid rgba(184, 150, 90, 0.28);
 }
 
-.footer-brand-name {
-  font-family: var(--font-display);
-  font-size: 1.6rem;
-  font-weight: 700;
-  color: #FAF7F2;
-  margin-bottom: 8px;
+.footer-logo-img {
+  width: 148px;
+  height: auto;
+  margin-bottom: 12px;
+  display: block;
 }
 
 .footer-tagline {
@@ -1578,6 +1588,15 @@ textarea.form-control {
 
   .section {
     padding: 88px 0;
+  }
+
+  .brand-logo-img {
+    height: 60px;
+  }
+
+  .story-signatures {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
   }
 
   .legacy-grid {
