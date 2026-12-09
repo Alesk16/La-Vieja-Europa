@@ -19,7 +19,7 @@ const RESTAURANT_CONFIG = {
   // Dirección Física (Place)
   direccionFisica: 'Av. Isabel la Católica N26-03 y Julio Zaldumbide, La Floresta, Quito',
   // Menú PDF Adjunto (File)
-  menuPdfUrl: 'assets/carta-la-vieja-europa.pdf',
+  menuPdfUrl: 'assets/MENU-LVE-2.0.pdf',
   // Horarios
   horarios: {
     lunes: '12:30 – 15:45',
@@ -438,6 +438,7 @@ const MENU_ITEMS = [
     badge: 'Receta de Luki',
     heritage: true,
     featured: true,
+    image: 'assets/images/plato-lomo-luki.jpg',
     price: '$20.00'
   },
   {
@@ -575,12 +576,83 @@ const MENU_ITEMS = [
 ];
 
 /**
+ * Datos de la Galería de Fotos (Restaurante, Clientes y Legado)
+ */
+const GALLERY_ITEMS = [
+  {
+    category: 'restaurante',
+    categoryLabel: 'El Restaurante',
+    title: 'Salón Principal y Horno de Leña',
+    description: 'Ambiente cálido de trattoria clásica en La Floresta, presidido por nuestro tradicional horno de leña.',
+    image: 'assets/images/restaurante-salon.jpg'
+  },
+  {
+    category: 'clientes',
+    categoryLabel: 'Clientes y Momentos',
+    title: 'Brindis en Buena Compañía',
+    description: 'Noches de vino tinto, pasta artesanal y pizza crocante compartidas entre amigos.',
+    image: 'assets/images/clientes-brindis.jpg'
+  },
+  {
+    category: 'restaurante',
+    categoryLabel: 'El Restaurante',
+    title: 'Terraza Jardín en La Floresta',
+    description: 'Un rincón soleado rodeado de plantas colgantes para disfrutar almuerzos al aire libre en Quito.',
+    image: 'assets/images/restaurante-terraza.jpg'
+  },
+  {
+    category: 'clientes',
+    categoryLabel: 'Clientes y Momentos',
+    title: 'Tradición Familiar Generación tras Generación',
+    description: 'Familias quiteñas reuniéndose alrededor de nuestra lasagna horneada en cazuela de barro.',
+    image: 'assets/images/clientes-familia.jpg'
+  },
+  {
+    category: 'restaurante',
+    categoryLabel: 'El Restaurante',
+    title: 'Escultura Romana y Mesa Servida',
+    description: 'Detalles clásicos europeos junto a nuestros risottos y tablas de antipasti recién servidos.',
+    image: 'assets/images/restaurante-salon-mesa.jpg'
+  },
+  {
+    category: 'familia',
+    categoryLabel: 'Legado Luki',
+    title: 'Luki Spaziani y Lupe Mora',
+    description: 'La esencia familiar detrás de casi seis décadas de hospitalidad italiana en Quito.',
+    image: 'assets/images/historia-luki-lupe.jpg'
+  },
+  {
+    category: 'restaurante',
+    categoryLabel: 'El Restaurante',
+    title: 'Antipasti y Focaccia de la Casa',
+    description: 'Quesos seleccionados, prosciutto, focaccia tibia y vista al salón principal.',
+    image: 'assets/images/restaurante-tabla.jpg'
+  },
+  {
+    category: 'familia',
+    categoryLabel: 'Legado Luki',
+    title: 'Recuerdo de Archivo en Cocina',
+    description: 'Luki y Lupe junto a sus preparaciones artesanales en los primeros años de trayectoria.',
+    image: 'assets/images/historia-archivo.jpg'
+  },
+  {
+    category: 'familia',
+    categoryLabel: 'Legado Luki',
+    title: 'Pasta Fresca Luki',
+    description: 'Producción diaria de pasta fresca con sémola de grano duro y huevo en nuestras máquinas italianas.',
+    image: 'assets/images/historia-fabrica.jpg'
+  }
+];
+
+/**
  * Inicialización cuando el DOM está listo
  */
 document.addEventListener('DOMContentLoaded', () => {
   initNavbarScroll();
   initMobileMenu();
   initMenuTabs();
+  initGallery();
+  initLightboxModal();
   initDateDefaults();
   initScrollReveal();
   initPrivacyModal();
@@ -812,30 +884,48 @@ function enviarReservaWhatsApp(event) {
 window.enviarReservaWhatsApp = enviarReservaWhatsApp;
 
 /**
- * 6. Enlaces directos de WhatsApp para Domicilio / Eventos y botón de reserva
+ * 6. Enlaces directos de WhatsApp para Portada, Domicilio, Eventos, Ubicación y Botón Flotante
  */
+function buildWhatsAppUrl(text) {
+  return `https://wa.me/${RESTAURANT_CONFIG.telefonoWhatsApp}?text=${encodeURIComponent(text)}`;
+}
+
 function initQuickWhatsAppLinks() {
-  const deliveryLink = document.getElementById('whatsapp-delivery-link');
-  const eventsLink = document.getElementById('whatsapp-events-link');
+  const quickMessages = [
+    [
+      'hero-whatsapp-link',
+      '¡Hola La Vieja Europa! Quisiera hacer una consulta o solicitar una reserva.'
+    ],
+    [
+      'whatsapp-delivery-link',
+      '¡Hola La Vieja Europa! Quisiera realizar un pedido a domicilio / para llevar. ¿Me pueden ayudar con las opciones disponibles hoy?'
+    ],
+    [
+      'whatsapp-events-link',
+      '¡Hola La Vieja Europa! Quisiera información sobre Delicatessen y cotización para un evento privado.'
+    ],
+    [
+      'location-whatsapp-link',
+      '¡Hola La Vieja Europa! Quisiera consultar disponibilidad de mesas o indicaciones para llegar.'
+    ],
+    [
+      'floating-whatsapp-link',
+      '¡Hola La Vieja Europa! Quisiera hacer una reserva o pedido.'
+    ]
+  ];
+
+  quickMessages.forEach(([id, message]) => {
+    const el = document.getElementById(id);
+    if (el) {
+      el.href = buildWhatsAppUrl(message);
+    }
+  });
+
   const pdfBtn = document.getElementById('download-menu-pdf');
   const bookingForm = document.getElementById('booking-form');
 
   if (bookingForm) {
     bookingForm.addEventListener('submit', enviarReservaWhatsApp);
-  }
-
-  if (deliveryLink) {
-    const msgDelivery = encodeURIComponent(
-      '¡Hola La Vieja Europa! Quisiera realizar un pedido a domicilio / para llevar. ¿Me pueden ayudar con las opciones disponibles hoy?'
-    );
-    deliveryLink.href = `https://wa.me/${RESTAURANT_CONFIG.telefonoWhatsApp}?text=${msgDelivery}`;
-  }
-
-  if (eventsLink) {
-    const msgEvents = encodeURIComponent(
-      '¡Hola La Vieja Europa! Quisiera información sobre Delicatessen y cotización para un evento privado.'
-    );
-    eventsLink.href = `https://wa.me/${RESTAURANT_CONFIG.telefonoWhatsApp}?text=${msgEvents}`;
   }
 
   if (pdfBtn) {
@@ -910,6 +1000,132 @@ function initPrivacyModal() {
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && modal.classList.contains('is-open')) {
       toggleModal(false);
+    }
+  });
+}
+
+/**
+ * 9. Galería Interactiva y Lightbox de Fotos
+ */
+let openGalleryLightbox = null;
+
+function initGallery() {
+  const tablist = document.getElementById('gallery-tablist');
+  const grid = document.getElementById('gallery-grid');
+  if (!tablist || !grid) return;
+
+  let activeFilter = 'todas';
+
+  const renderGallery = (filter) => {
+    const items =
+      filter === 'todas'
+        ? GALLERY_ITEMS
+        : GALLERY_ITEMS.filter((item) => item.category === filter);
+
+    grid.innerHTML = items
+      .map(
+        (item, index) => `
+        <article
+          class="gallery-card"
+          style="animation-delay: ${index * 45}ms"
+          tabindex="0"
+          role="button"
+          aria-label="Ampliar fotografía: ${escapeHtml(item.title)}"
+          data-image="${escapeHtml(item.image)}"
+          data-caption="${escapeHtml(item.title)} — ${escapeHtml(item.description)}"
+        >
+          <div class="gallery-card-media">
+            <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)} — La Vieja Europa" loading="lazy">
+          </div>
+          <div class="gallery-card-body">
+            <span class="gallery-card-tag">${escapeHtml(item.categoryLabel)}</span>
+            <h3 class="gallery-card-title">${escapeHtml(item.title)}</h3>
+            <p class="gallery-card-desc">${escapeHtml(item.description)}</p>
+          </div>
+        </article>
+      `
+      )
+      .join('');
+
+    grid.querySelectorAll('.gallery-card').forEach((card) => {
+      const openCard = () => {
+        if (typeof openGalleryLightbox === 'function') {
+          openGalleryLightbox(card.dataset.image, card.dataset.caption, card);
+        }
+      };
+      card.addEventListener('click', openCard);
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openCard();
+        }
+      });
+    });
+  };
+
+  const tabs = tablist.querySelectorAll('[role="tab"]');
+  const selectTab = (newTab) => {
+    activeFilter = newTab.dataset.gallery;
+    tabs.forEach((tab) => {
+      const isSelected = tab === newTab;
+      tab.classList.toggle('is-active', isSelected);
+      tab.setAttribute('aria-selected', String(isSelected));
+      tab.setAttribute('tabindex', isSelected ? '0' : '-1');
+    });
+    renderGallery(activeFilter);
+  };
+
+  tabs.forEach((tab, idx) => {
+    tab.addEventListener('click', () => selectTab(tab));
+    tab.addEventListener('keydown', (e) => {
+      let nextIdx = null;
+      if (e.key === 'ArrowRight') nextIdx = (idx + 1) % tabs.length;
+      if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + tabs.length) % tabs.length;
+      if (nextIdx !== null) {
+        e.preventDefault();
+        tabs[nextIdx].focus();
+        selectTab(tabs[nextIdx]);
+      }
+    });
+  });
+
+  renderGallery(activeFilter);
+}
+
+function initLightboxModal() {
+  const modal = document.getElementById('gallery-lightbox');
+  const closeBtn = document.getElementById('close-lightbox-modal');
+  const imgEl = document.getElementById('lightbox-img');
+  const captionEl = document.getElementById('lightbox-caption');
+  if (!modal || !closeBtn || !imgEl || !captionEl) return;
+
+  let lastTrigger = null;
+
+  const closeLightbox = () => {
+    modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden', 'true');
+    if (lastTrigger && typeof lastTrigger.focus === 'function') {
+      lastTrigger.focus();
+    }
+  };
+
+  openGalleryLightbox = (src, caption, triggerEl) => {
+    lastTrigger = triggerEl || null;
+    imgEl.src = src;
+    imgEl.alt = caption;
+    captionEl.textContent = caption;
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
+    closeBtn.focus();
+  };
+
+  closeBtn.addEventListener('click', closeLightbox);
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal) closeLightbox();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && modal.classList.contains('is-open')) {
+      closeLightbox();
     }
   });
 }
