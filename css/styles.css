@@ -754,24 +754,15 @@ h3,
   gap: 14px;
 }
 
-.story-sig-monogram {
-  width: 44px;
-  height: 44px;
+.story-sig-avatar {
+  width: 52px;
+  height: 52px;
   border-radius: 50%;
-  background-color: var(--color-primary);
-  color: var(--color-accent);
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 1.05rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  object-fit: cover;
+  object-position: top center;
+  border: 2px solid var(--color-accent);
+  box-shadow: 0 4px 12px rgba(30, 30, 30, 0.12);
   flex-shrink: 0;
-}
-
-.story-sig-monogram--owner {
-  background-color: var(--color-secondary);
-  color: #FAF7F2;
 }
 
 .story-sig-name {
@@ -784,6 +775,111 @@ h3,
 .story-sig-role {
   font-size: 0.85rem;
   color: var(--text-muted);
+}
+
+/* Legado Familiar (Empresa Familiar) */
+.family-legacy {
+  margin-top: 64px;
+  padding-top: 52px;
+  border-top: 1px solid rgba(184, 150, 90, 0.35);
+}
+
+.family-legacy-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 36px;
+}
+
+.family-legacy-heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 0.65rem;
+}
+
+.family-legacy-sub {
+  font-size: 0.98rem;
+  color: var(--text-muted);
+}
+
+.family-legacy-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+
+.family-card {
+  background-color: var(--bg-surface);
+  border: 1px solid rgba(184, 150, 90, 0.32);
+  border-radius: var(--radius-md);
+  padding: 28px 22px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  box-shadow: 0 6px 20px rgba(30, 30, 30, 0.04);
+  transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+}
+
+.family-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--color-accent);
+}
+
+.family-card--highlight {
+  background-color: var(--bg-card);
+  border-color: var(--color-accent);
+}
+
+.family-card-avatar-wrap {
+  width: 108px;
+  height: 108px;
+  border-radius: 50%;
+  padding: 4px;
+  border: 1.5px solid var(--color-accent);
+  background-color: #FFFFFF;
+  box-shadow: 0 6px 18px rgba(30, 30, 30, 0.08);
+}
+
+.family-card-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.family-card-bio {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+  flex: 1;
+}
+
+.family-card-meta {
+  padding-top: 12px;
+  border-top: 1px dashed rgba(184, 150, 90, 0.35);
+  width: 100%;
+}
+
+.family-card-name {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 3px;
+}
+
+.family-card-role {
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
 }
 
 /* ==========================================================================
@@ -1618,6 +1714,10 @@ textarea.form-control {
     gap: 24px;
   }
 
+  .family-legacy-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
   .gallery-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 22px;
@@ -1695,6 +1795,11 @@ textarea.form-control {
   .menu-grid,
   .gallery-grid {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .family-legacy-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
   }
 
   .services-grid {
